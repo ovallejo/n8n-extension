@@ -1,0 +1,12 @@
+{
+  "name": "n8n-extension",
+  "version": "1.0.0",
+  "description": "Extensión para n8n",
+  "dependencies": {
+    "epubjs": "^0.3.93",
+    "pdfjs-dist": "^4.4.168",
+    "mammoth": "^1.7.3",
+    "jszip": "^3.10.1",
+    "xml2js": "^0.6.2"
+  }
+}
